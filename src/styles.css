@@ -1,1 +1,31 @@
-/* You can add global styles to this file, and also import other style files */
+/* Add padding for fixed navbar */
+body {
+  padding-top: 76px;
+  background-color: #fbfbfd;
+}
+
+/* Hover animation for cards */
+.hover-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important;
+}
+
+/* Custom link colors */
+.text-decoration-none {
+  transition: color 0.2s ease;
+}
+
+.text-decoration-none:hover {
+  color: #0d6efd !important;
+}
+
+/* Custom styles for project cards */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+

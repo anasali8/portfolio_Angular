@@ -1,0 +1,57 @@
+<section class="container py-5 mt-5" style="height: 81vh;">
+  <div class="text-center mb-5">
+    <h1 class="display-4 fw-bold mb-3">Let's Connect</h1>
+    <p class="lead text-muted">Have a project in mind? I'd love to help bring it to life.</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-4">
+      <div class="row g-4">
+        <div class="col-12">
+          <div class="card text-center p-4 h-100 shadow-sm hover-card">
+            <div class="mb-3">
+              <i class="bi bi-envelope-fill text-primary fs-1"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Email Me</h5>
+            <a href="mailto:anasali00618&#64;gmail.com" class="text-decoration-none">anasali00618&#64;gmail.com</a>
+          </div>
+        </div>
+        
+        <div class="col-12">
+          <div class="card text-center p-4 h-100 shadow-sm hover-card">
+            <div class="mb-3">
+              <i class="bi bi-github text-primary fs-1"></i>
+            </div>
+            <h5 class="fw-bold mb-2">GitHub</h5>
+            <a href="https://github.com/anasali8" target="_blank" rel="noopener" class="text-decoration-none">github.com/anasali8</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-8">
+      <div class="card shadow-sm p-4">
+        <form (submit)="0">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-medium">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your name">
+          </div>
+          
+          <div class="mb-3">
+            <label for="email" class="form-label fw-medium">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Your email address">
+          </div>
+
+          <div class="mb-4">
+            <label for="message" class="form-label fw-medium">Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Tell me about your project"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">
+            <i class="bi bi-send me-2"></i>Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

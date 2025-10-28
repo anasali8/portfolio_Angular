@@ -1,0 +1,26 @@
+<section class="container py-5 mt-5" style="height: 81vh;">
+  <div class="text-center mb-5">
+    <h1 class="display-4 fw-bold mb-3">Featured Projects</h1>
+    <p class="lead text-muted">A selection of my recent work in web and desktop development.</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let p of projects">
+      <div class="card h-100 shadow-sm hover-card">
+        <div class="position-relative">
+          <img [src]="p.image" [alt]="p.title" class="card-img-top">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title fw-bold">{{ p.title }}</h5>
+          <p class="card-text text-muted">{{ p.description }}</p>
+          <div class="mb-3">
+            <span class="badge bg-light text-dark border me-2 mb-2" *ngFor="let tech of p.tech">{{ tech }}</span>
+          </div>
+          <a [href]="p.url" target="_blank" rel="noopener" class="btn btn-primary w-100">
+            <i class="bi bi-github me-2"></i>View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
